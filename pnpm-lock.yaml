@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@orbitdb/core':
         specifier: ^4.0.0
-        version: 4.0.0
+        version: 4.0.1
       '@orbitdb/core-types':
         specifier: ^2.0.0
         version: 2.0.0(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -1687,6 +1687,10 @@ packages:
 
   '@orbitdb/core@4.0.0':
     resolution: {integrity: sha512-JPnoVzNYxJ8XxjXVzkuVOK/eLzz5xGzRHhPJaUdDhWwBDqvQkpks7bxL4qiA+HswN7EgyC6u20WIt62fRU9wDg==}
+    engines: {node: '>=22.0.0'}
+
+  '@orbitdb/core@4.0.1':
+    resolution: {integrity: sha512-PWSV+ObcTQONxzLbnhBmwmZuWrk+IKPxGn3sIOLX/5fHUFHwhuUyZi0vrDQsf6wsuy/QN0ZsMb9hdJbcDadf4g==}
     engines: {node: '>=22.0.0'}
 
   '@orbitdb/feed-db@2.0.0':
@@ -5920,6 +5924,10 @@ packages:
     resolution: {integrity: sha512-MitaVsCuCFIvOLLPIU7NnfrZvS9H9h7kwMUkDo+T2pEISaJD48IV9S8iIdXB7PsvvdxyYcsSTTrr90XKsbulNw==}
     engines: {node: '>=18'}
 
+  p-queue@10.0.0:
+    resolution: {integrity: sha512-P2wrCri3bhGLPo3kX7qYVXbo/5GvaVATU0DpO24CbeT53Y4z35t8JUWku04ERpXHUYB5rPMi3TkWE3fmJgx5rA==}
+    engines: {node: '>=22'}
+
   p-queue@8.1.1:
     resolution: {integrity: sha512-aNZ+VfjobsWryoiPnEApGGmf5WmNsCo9xu8dfaYamG5qaLP7ClhLN6NgsFe6SwJ2UbLEBK5dv9x8Mn5+RVhMWQ==}
     engines: {node: '>=18'}
@@ -9907,6 +9915,19 @@ snapshots:
       timeout-abort-controller: 3.0.0
       uint8arrays: 5.1.1
 
+  '@orbitdb/core@4.0.1':
+    dependencies:
+      '@ipld/dag-cbor': 9.2.7
+      '@libp2p/crypto': 5.2.1
+      any-signal: 4.2.0
+      it-pipe: 3.0.1
+      level: 10.0.0
+      lru: 3.1.0
+      multiformats: 13.4.2
+      p-queue: 10.0.0
+      timeout-abort-controller: 3.0.0
+      uint8arrays: 6.1.1
+
   '@orbitdb/feed-db@2.0.0(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@helia/libp2p': 2.1.5(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -9922,7 +9943,7 @@ snapshots:
   '@orbitdb/nested-db@2.2.0(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@helia/libp2p': 2.1.5(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)
-      '@orbitdb/core': 4.0.0
+      '@orbitdb/core': 4.0.1
       helia: 7.1.16(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)
       it-all: 3.0.11
       tiny-typed-emitter: 2.1.0
@@ -9935,7 +9956,7 @@ snapshots:
 
   '@orbitdb/ordered-keyvalue-db@2.0.1(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@orbitdb/core': 4.0.0
+      '@orbitdb/core': 4.0.1
       helia: 7.1.16(react-native@0.87.1(@babel/core@7.29.7(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1))(supports-color@8.1.1)
       it-all: 3.0.11
       tiny-typed-emitter: 2.1.0
@@ -15363,6 +15384,8 @@ snapshots:
       aggregate-error: 3.1.0
 
   p-map@7.0.8: {}
+
+  p-queue@10.0.0: {}
 
   p-queue@8.1.1:
     dependencies:
