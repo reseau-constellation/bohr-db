@@ -5,7 +5,7 @@ allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
   - '@orbitdb/core-types@2.0.0'
-  - '@orbitdb/feed-db@2.0.0'
+  - '@orbitdb/feed-db@2.0.0 || 2.0.1'
   - '@orbitdb/nested-db@2.2.0'
-  - '@orbitdb/set-db@2.2.1'
+  - '@orbitdb/set-db@2.2.1 || 2.2.2'
   - '@orbitdb/ordered-keyvalue-db@2.0.0 || 2.0.1'

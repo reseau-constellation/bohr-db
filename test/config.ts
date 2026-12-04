@@ -6,8 +6,8 @@ import { LevelBlockstore } from "blockstore-level";
 import { identify } from "@libp2p/identify";
 import { webSockets } from "@libp2p/websockets";
 import { webRTC } from "@libp2p/webrtc";
-import { noise } from "@chainsafe/libp2p-noise";
-import { yamux } from "@chainsafe/libp2p-yamux";
+import { noise } from "@libp2p/noise";
+import { yamux } from "@libp2p/yamux";
 import { gossipsub } from "@libp2p/gossipsub";
 import { circuitRelayTransport } from "@libp2p/circuit-relay-v2";
 
