@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@orbitdb/core':
         specifier: ^4.0.3
-        version: 4.0.3
+        version: 4.0.4
       '@orbitdb/core-types':
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)
@@ -1275,6 +1275,9 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
+  '@ipld/dag-cbor@10.0.2':
+    resolution: {integrity: sha512-1eCD4YMTlkx5i36oQUmeAojLS/wu+XCd1Gs31BA0afk0TaVkhnyMofIAT/pi0wV3HS3/G7QSN/1NibhiksMyZQ==}
+
   '@ipld/dag-cbor@11.0.0':
     resolution: {integrity: sha512-acQ7PkMIvGvEiMr+Fksl1sLgJKXrTiaKWAEmH1OJZKXwPGttuX5W1evOmH89jyF57yzE7/UqGM/pT05bB3348w==}
 
@@ -1598,6 +1601,10 @@ packages:
 
   '@orbitdb/core@4.0.3':
     resolution: {integrity: sha512-boYGjV68pDr4+I4hPFL07A//tTPYcH53JDx9quW0dcwBIT7vGXI+0wgLgOpKz4ZAuzBRb+d+zmqPk5Yr88yT7g==}
+    engines: {node: '>=22.0.0'}
+
+  '@orbitdb/core@4.0.4':
+    resolution: {integrity: sha512-VBaCe2VHQ0qniCzEd6PiHSy74eYWenLvVtvaQMejEnctPLPWUN3Y9mozQ9N2XGXf8o6a0w6/Ud6S/7ydJS5umA==}
     engines: {node: '>=22.0.0'}
 
   '@orbitdb/feed-db@2.0.1':
@@ -2646,6 +2653,10 @@ packages:
 
   cborg@5.1.11:
     resolution: {integrity: sha512-oc6Pzg/gkTobxHZNgMmny+G99dOeBMbAmnGHcZWMKtolxZBIVwfi0Pj0khxEtNU8HMFdbT5sK0HmtgecDUPP0A==}
+    hasBin: true
+
+  cborg@6.2.1:
+    resolution: {integrity: sha512-DwiF3Jd5RW6kJuTQMzQb/sdZD03utp15EcQNOMTvE/ZYCdDPzETsGOY5lj8imKxbsEuYvOzcMSiKLiT4C2/2Lw==}
     hasBin: true
 
   cborg@7.0.0:
@@ -8291,6 +8302,11 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
+  '@ipld/dag-cbor@10.0.2':
+    dependencies:
+      cborg: 6.2.1
+      multiformats: 14.0.8
+
   '@ipld/dag-cbor@11.0.0':
     dependencies:
       cborg: 7.0.0
@@ -9019,6 +9035,18 @@ snapshots:
       level: 10.0.0
       lru: 3.1.0
       multiformats: 13.4.2
+      p-queue: 10.0.0
+      timeout-abort-controller: 3.0.0
+      uint8arrays: 6.1.1
+
+  '@orbitdb/core@4.0.4':
+    dependencies:
+      '@ipld/dag-cbor': 10.0.2
+      '@libp2p/crypto': 5.2.1
+      any-signal: 4.2.0
+      level: 10.0.0
+      lru: 3.1.0
+      multiformats: 14.0.8
       p-queue: 10.0.0
       timeout-abort-controller: 3.0.0
       uint8arrays: 6.1.1
@@ -10458,6 +10486,8 @@ snapshots:
   caniuse-lite@1.0.30001829: {}
 
   cborg@5.1.11: {}
+
+  cborg@6.2.1: {}
 
   cborg@7.0.0: {}
 
