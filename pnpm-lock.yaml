@@ -77,7 +77,7 @@ importers:
         version: 10.0.10
       '@types/node':
         specifier: ^26.6.11
-        version: 26.6.11
+        version: 26.6.12
       '@typescript-eslint/eslint-plugin':
         specifier: ^8.74.0
         version: 8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
@@ -1281,9 +1281,6 @@ packages:
   '@ipld/dag-cbor@11.0.0':
     resolution: {integrity: sha512-acQ7PkMIvGvEiMr+Fksl1sLgJKXrTiaKWAEmH1OJZKXwPGttuX5W1evOmH89jyF57yzE7/UqGM/pT05bB3348w==}
 
-  '@ipld/dag-cbor@9.2.7':
-    resolution: {integrity: sha512-ZmfXmElRWATr+hoUTSAOr6HUcjVhOcNHDqgczc76qte2DHHFEK0ZhNzUcdTDQhF/VSIvf2ioaRTRLWwLc83sNw==}
-
   '@ipld/dag-json@12.0.0':
     resolution: {integrity: sha512-uBUXglydSZ82ntBS/Xsx7xE7DZdDYmVMFzT+fFa5/oaKU52/yWgp3MjmkyHxVsnHOuuQuHAuKpDLDNeB5yomFQ==}
 
@@ -1598,10 +1595,6 @@ packages:
 
   '@orbitdb/core-types@2.0.0':
     resolution: {integrity: sha512-iCSmXrbElVEN8qkqA2DbTdzM66z8dc5BllxHFLT6TxYguXoBdzf1TyYOpi7OVflD/YWi1AiWen01UdamAVaGlw==}
-
-  '@orbitdb/core@4.0.3':
-    resolution: {integrity: sha512-boYGjV68pDr4+I4hPFL07A//tTPYcH53JDx9quW0dcwBIT7vGXI+0wgLgOpKz4ZAuzBRb+d+zmqPk5Yr88yT7g==}
-    engines: {node: '>=22.0.0'}
 
   '@orbitdb/core@4.0.4':
     resolution: {integrity: sha512-VBaCe2VHQ0qniCzEd6PiHSy74eYWenLvVtvaQMejEnctPLPWUN3Y9mozQ9N2XGXf8o6a0w6/Ud6S/7ydJS5umA==}
@@ -1949,8 +1942,8 @@ packages:
   '@types/node@24.19.4':
     resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
@@ -2650,10 +2643,6 @@ packages:
 
   caniuse-lite@1.0.30001829:
     resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
-
-  cborg@5.1.11:
-    resolution: {integrity: sha512-oc6Pzg/gkTobxHZNgMmny+G99dOeBMbAmnGHcZWMKtolxZBIVwfi0Pj0khxEtNU8HMFdbT5sK0HmtgecDUPP0A==}
-    hasBin: true
 
   cborg@6.2.1:
     resolution: {integrity: sha512-DwiF3Jd5RW6kJuTQMzQb/sdZD03utp15EcQNOMTvE/ZYCdDPzETsGOY5lj8imKxbsEuYvOzcMSiKLiT4C2/2Lw==}
@@ -8312,11 +8301,6 @@ snapshots:
       cborg: 7.0.0
       multiformats: 14.0.8
 
-  '@ipld/dag-cbor@9.2.7':
-    dependencies:
-      cborg: 5.1.11
-      multiformats: 13.4.2
-
   '@ipld/dag-json@12.0.0':
     dependencies:
       cborg: 7.0.0
@@ -9026,19 +9010,6 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@orbitdb/core@4.0.3':
-    dependencies:
-      '@ipld/dag-cbor': 9.2.7
-      '@libp2p/crypto': 5.2.1
-      any-signal: 4.2.0
-      it-pipe: 3.0.1
-      level: 10.0.0
-      lru: 3.1.0
-      multiformats: 13.4.2
-      p-queue: 10.0.0
-      timeout-abort-controller: 3.0.0
-      uint8arrays: 6.1.1
-
   '@orbitdb/core@4.0.4':
     dependencies:
       '@ipld/dag-cbor': 10.0.2
@@ -9054,7 +9025,7 @@ snapshots:
   '@orbitdb/feed-db@2.0.1(supports-color@8.1.1)':
     dependencies:
       '@helia/libp2p': 2.2.0(supports-color@8.1.1)
-      '@orbitdb/core': 4.0.3
+      '@orbitdb/core': 4.0.4
       helia: 7.2.0(supports-color@8.1.1)
       tiny-typed-emitter: 2.1.0
     transitivePeerDependencies:
@@ -9066,7 +9037,7 @@ snapshots:
   '@orbitdb/nested-db@2.2.0(supports-color@8.1.1)':
     dependencies:
       '@helia/libp2p': 2.2.0(supports-color@8.1.1)
-      '@orbitdb/core': 4.0.3
+      '@orbitdb/core': 4.0.4
       helia: 7.2.0(supports-color@8.1.1)
       it-all: 3.0.11
       tiny-typed-emitter: 2.1.0
@@ -9079,7 +9050,7 @@ snapshots:
 
   '@orbitdb/ordered-keyvalue-db@2.0.1(supports-color@8.1.1)':
     dependencies:
-      '@orbitdb/core': 4.0.3
+      '@orbitdb/core': 4.0.4
       helia: 7.2.0(supports-color@8.1.1)
       it-all: 3.0.11
       tiny-typed-emitter: 2.1.0
@@ -9091,7 +9062,7 @@ snapshots:
 
   '@orbitdb/set-db@2.2.2(supports-color@8.1.1)':
     dependencies:
-      '@orbitdb/core': 4.0.3
+      '@orbitdb/core': 4.0.4
       helia: 7.2.0(supports-color@8.1.1)
       tiny-typed-emitter: 2.1.0
     transitivePeerDependencies:
@@ -9471,7 +9442,7 @@ snapshots:
 
   '@types/dns-packet@5.6.5':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 24.19.4
 
   '@types/esrecurse@4.3.1': {}
 
@@ -9502,13 +9473,13 @@ snapshots:
   '@types/multicast-dns@7.2.4':
     dependencies:
       '@types/dns-packet': 5.6.5
-      '@types/node': 26.6.11
+      '@types/node': 24.19.4
 
   '@types/node@24.19.4':
     dependencies:
       undici-types: 7.24.6
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -10484,8 +10455,6 @@ snapshots:
   camelcase@9.0.0: {}
 
   caniuse-lite@1.0.30001829: {}
-
-  cborg@5.1.11: {}
 
   cborg@6.2.1: {}
 
