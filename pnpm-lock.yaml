@@ -56,13 +56,13 @@ importers:
         version: 4.2.20
       '@libp2p/gossipsub':
         specifier: ^17.2.3
-        version: 17.2.6
+        version: 17.2.7
       '@libp2p/identify':
         specifier: ^4.1.20
         version: 4.1.21
       '@libp2p/noise':
         specifier: ^17.0.9
-        version: 17.0.12
+        version: 17.0.13
       '@libp2p/webrtc':
         specifier: ^7.0.5
         version: 7.0.6
@@ -71,7 +71,7 @@ importers:
         version: 10.1.29
       '@libp2p/yamux':
         specifier: ^8.0.9
-        version: 8.0.12
+        version: 8.0.13
       '@types/mocha':
         specifier: ^10.0.10
         version: 10.0.10
@@ -1358,8 +1358,8 @@ packages:
   '@libp2p/dcutr@3.0.34':
     resolution: {integrity: sha512-W0Vdr9bLBPFuSGGut3s2KzXmdt6xdUlurH/5lRaVFZqzjdxffDzpkAR6aWscVs5SUSyz+JdFnlxY5xCmSyqAAg==}
 
-  '@libp2p/gossipsub@17.2.6':
-    resolution: {integrity: sha512-THQssk1AV2dok8NUI4K+J0az/D36/OlNy76yu86mCVb+yVoI7P9oy3u23KbSbdcWa6wbED3cHVu5wY7T4CwyYA==}
+  '@libp2p/gossipsub@17.2.7':
+    resolution: {integrity: sha512-0HdvGDenDZv2Kg2O4VS3QYFV8SWHKNBueYHkFxkhy+9wq+xb963YoHpXb1yW/qHzXZzIiiFwF5TgaRp5oDjXPw==}
     engines: {npm: '>=8.7.0'}
 
   '@libp2p/http-fetch@4.0.4':
@@ -1410,6 +1410,9 @@ packages:
   '@libp2p/noise@17.0.12':
     resolution: {integrity: sha512-11y/rDrnMDqolc+Xhfmg/AgKpYypMy2cui/HHvggM4tiHy0i+KhjW5mmHg0+85ywtlIS0WnzRbXbDTQsPeu9rA==}
 
+  '@libp2p/noise@17.0.13':
+    resolution: {integrity: sha512-7VMvSMW1BctCeF3cqf10wjMRoTa4VISx7pxtvWlt4ksLLAza6PoLm/qrYWmVwKPvWEN+R+H6Wd5uQbi1d7O7IA==}
+
   '@libp2p/peer-collections@7.0.34':
     resolution: {integrity: sha512-RiJ5npHn4mk04StGBnTpBiIc9ZTP7f5CObJY1r/Y+c9m4tCA/LUQqgPEELZfckAFbNcjqoSt455I61BkGvHsBw==}
 
@@ -1456,6 +1459,9 @@ packages:
 
   '@libp2p/yamux@8.0.12':
     resolution: {integrity: sha512-5naWoaftamSfUEYAYAV+0EKf7nrV6kpKrIWAHoWQTsuegIGgTDJePx69158a5aJNQdlh0GuQVHGRYnOYT+xURA==}
+
+  '@libp2p/yamux@8.0.13':
+    resolution: {integrity: sha512-s9P7hW1xDj4McRNMzbc3zB8vk5d0oKLpsRNauIrOAy+2fxCDJkkTVnji8k3pLiunFskUHhDZF56xJTB7lPOf5A==}
 
   '@multiformats/dns@1.0.15':
     resolution: {integrity: sha512-W0zAMABtAn+3chgFcPGvllKND7M6GblMAAFcJQTy+iMmGiyFErZYPzAh2b50Y3SFf340iFV7+ckVgZkGfUyxzA==}
@@ -8492,7 +8498,7 @@ snapshots:
       protons-runtime: 7.1.2
       uint8arraylist: 3.0.2
 
-  '@libp2p/gossipsub@17.2.6':
+  '@libp2p/gossipsub@17.2.7':
     dependencies:
       '@libp2p/crypto': 5.2.1
       '@libp2p/interface': 3.4.0
@@ -8703,6 +8709,22 @@ snapshots:
       uint8arrays: 6.1.1
       wherearewe: 2.0.1
 
+  '@libp2p/noise@17.0.13':
+    dependencies:
+      '@chainsafe/as-chacha20poly1305': 0.1.0
+      '@chainsafe/as-sha256': 1.2.5
+      '@libp2p/crypto': 5.2.1
+      '@libp2p/interface': 3.4.0
+      '@libp2p/peer-id': 6.0.19
+      '@libp2p/utils': 7.4.7
+      '@noble/ciphers': 2.4.0
+      '@noble/curves': 2.4.0
+      '@noble/hashes': 2.4.0
+      protons-runtime: 7.1.2
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+      wherearewe: 2.0.1
+
   '@libp2p/peer-collections@7.0.34':
     dependencies:
       '@libp2p/interface': 3.4.0
@@ -8884,6 +8906,13 @@ snapshots:
       - utf-8-validate
 
   '@libp2p/yamux@8.0.12':
+    dependencies:
+      '@libp2p/interface': 3.4.0
+      '@libp2p/utils': 7.4.7
+      race-signal: 2.0.2
+      uint8arraylist: 3.0.2
+
+  '@libp2p/yamux@8.0.13':
     dependencies:
       '@libp2p/interface': 3.4.0
       '@libp2p/utils': 7.4.7
@@ -9965,7 +9994,7 @@ snapshots:
       proper-lockfile: 4.1.2
       react-native-test-runner: 5.0.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       read-pkg-up: 11.0.0
-      rimraf: 6.1.4
+      rimraf: 6.1.5
       semantic-release: 25.0.9(supports-color@8.1.1)(typescript@6.0.3)
       semantic-release-monorepo: 8.0.2(semantic-release@25.0.9(supports-color@8.1.1)(typescript@6.0.3))(supports-color@8.1.1)
       semver: 7.8.6
@@ -13839,7 +13868,7 @@ snapshots:
       p-map: 3.0.0
       process-on-spawn: 1.1.0
       resolve-from: 5.0.0
-      rimraf: 6.1.4
+      rimraf: 6.1.5
       signal-exit: 3.0.7
       spawn-wrap: 3.0.0
       test-exclude: 8.0.0
