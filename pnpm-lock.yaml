@@ -122,7 +122,7 @@ importers:
         version: 0.3.0
       prettier:
         specifier: ^3.10.2
-        version: 3.10.2
+        version: 3.10.3
       process:
         specifier: ^0.11.10
         version: 0.11.10
@@ -1407,9 +1407,6 @@ packages:
   '@libp2p/multistream-select@7.0.34':
     resolution: {integrity: sha512-LWCBVONWKW0KGBkI24wYM1edlMa1YU4jZ49mc9xiNSY+YoZvLpKsGOSgue6I9t7eZV5mXFlj2CmjVRe9fsF3lg==}
 
-  '@libp2p/noise@17.0.12':
-    resolution: {integrity: sha512-11y/rDrnMDqolc+Xhfmg/AgKpYypMy2cui/HHvggM4tiHy0i+KhjW5mmHg0+85ywtlIS0WnzRbXbDTQsPeu9rA==}
-
   '@libp2p/noise@17.0.13':
     resolution: {integrity: sha512-7VMvSMW1BctCeF3cqf10wjMRoTa4VISx7pxtvWlt4ksLLAza6PoLm/qrYWmVwKPvWEN+R+H6Wd5uQbi1d7O7IA==}
 
@@ -1456,9 +1453,6 @@ packages:
 
   '@libp2p/websockets@10.1.29':
     resolution: {integrity: sha512-6/YsZXfSRpTNCk4nRrkZqBiHtaTWL9oQw27Gy1Rnc9TsRA34vQJ4hUr+YYIKFwLp0j0HwXUz7gvM/1bDoL4W9A==}
-
-  '@libp2p/yamux@8.0.12':
-    resolution: {integrity: sha512-5naWoaftamSfUEYAYAV+0EKf7nrV6kpKrIWAHoWQTsuegIGgTDJePx69158a5aJNQdlh0GuQVHGRYnOYT+xURA==}
 
   '@libp2p/yamux@8.0.13':
     resolution: {integrity: sha512-s9P7hW1xDj4McRNMzbc3zB8vk5d0oKLpsRNauIrOAy+2fxCDJkkTVnji8k3pLiunFskUHhDZF56xJTB7lPOf5A==}
@@ -5740,8 +5734,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -8249,7 +8243,7 @@ snapshots:
       '@libp2p/keychain': 6.1.11
       '@libp2p/mdns': 12.0.38
       '@libp2p/mplex': 12.0.38
-      '@libp2p/noise': 17.0.12
+      '@libp2p/noise': 17.0.13
       '@libp2p/peer-id': 6.0.19
       '@libp2p/ping': 3.1.19
       '@libp2p/tcp': 11.0.34
@@ -8257,7 +8251,7 @@ snapshots:
       '@libp2p/upnp-nat': 4.0.34
       '@libp2p/webrtc': 7.0.6
       '@libp2p/websockets': 10.1.29
-      '@libp2p/yamux': 8.0.12
+      '@libp2p/yamux': 8.0.13
       '@multiformats/multiaddr': 13.0.3
       it-foreach: 2.1.7
       it-map: 3.1.6
@@ -8693,22 +8687,6 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
-  '@libp2p/noise@17.0.12':
-    dependencies:
-      '@chainsafe/as-chacha20poly1305': 0.1.0
-      '@chainsafe/as-sha256': 1.2.5
-      '@libp2p/crypto': 5.2.1
-      '@libp2p/interface': 3.4.0
-      '@libp2p/peer-id': 6.0.19
-      '@libp2p/utils': 7.4.7
-      '@noble/ciphers': 2.4.0
-      '@noble/curves': 2.4.0
-      '@noble/hashes': 2.4.0
-      protons-runtime: 7.1.2
-      uint8arraylist: 3.0.2
-      uint8arrays: 6.1.1
-      wherearewe: 2.0.1
-
   '@libp2p/noise@17.0.13':
     dependencies:
       '@chainsafe/as-chacha20poly1305': 0.1.0
@@ -8864,7 +8842,7 @@ snapshots:
       '@libp2p/interface': 3.4.0
       '@libp2p/interface-internal': 3.2.4
       '@libp2p/keychain': 6.1.11
-      '@libp2p/noise': 17.0.12
+      '@libp2p/noise': 17.0.13
       '@libp2p/peer-id': 6.0.19
       '@libp2p/utils': 7.4.7
       '@multiformats/multiaddr': 13.0.3
@@ -8904,13 +8882,6 @@ snapshots:
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
-
-  '@libp2p/yamux@8.0.12':
-    dependencies:
-      '@libp2p/interface': 3.4.0
-      '@libp2p/utils': 7.4.7
-      race-signal: 2.0.2
-      uint8arraylist: 3.0.2
 
   '@libp2p/yamux@8.0.13':
     dependencies:
@@ -14337,7 +14308,7 @@ snapshots:
 
   premove@4.0.0: {}
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   pretty-ms@9.3.1:
     dependencies:
