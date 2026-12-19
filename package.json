@@ -45,7 +45,7 @@
     "@libp2p/gossipsub": "^17.2.3",
     "@libp2p/identify": "^4.1.20",
     "@libp2p/noise": "^17.0.9",
-    "@libp2p/webrtc": "^7.0.5",
+    "@libp2p/webrtc": "^8.0.0",
     "@libp2p/websockets": "^10.1.27",
     "@libp2p/yamux": "^8.0.9",
     "@types/mocha": "^10.0.10",
