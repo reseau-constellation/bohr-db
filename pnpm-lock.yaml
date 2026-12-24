@@ -53,25 +53,25 @@ importers:
         version: 2.2.1(supports-color@8.1.1)
       '@libp2p/circuit-relay-v2':
         specifier: ^4.2.19
-        version: 4.2.21
+        version: 4.2.22
       '@libp2p/gossipsub':
         specifier: ^17.2.3
-        version: 17.2.8
+        version: 17.2.9
       '@libp2p/identify':
         specifier: ^4.1.20
-        version: 4.1.22
+        version: 4.1.23
       '@libp2p/noise':
         specifier: ^17.0.9
-        version: 17.0.14
+        version: 17.0.15
       '@libp2p/webrtc':
         specifier: ^8.0.0
-        version: 8.0.3
+        version: 8.0.4
       '@libp2p/websockets':
         specifier: ^10.1.27
-        version: 10.1.30
+        version: 10.1.31
       '@libp2p/yamux':
         specifier: ^8.0.9
-        version: 8.0.14
+        version: 8.0.15
       '@types/mocha':
         specifier: ^10.0.10
         version: 10.0.10
@@ -113,7 +113,7 @@ importers:
         version: 3.2.0
       libp2p:
         specifier: ^3.5.3
-        version: 3.6.0
+        version: 3.6.1
       mocha:
         specifier: ^12.0.3
         version: 12.0.3
@@ -1352,6 +1352,9 @@ packages:
   '@libp2p/circuit-relay-v2@4.2.21':
     resolution: {integrity: sha512-N+fUA94wJtEfI6VVsiJnoohU1m0bmBienWHnj7QUi8T31EFCcDW2mMowB2b/DONbH2K+uPQVP+mxl84PVGQA7g==}
 
+  '@libp2p/circuit-relay-v2@4.2.22':
+    resolution: {integrity: sha512-6TvZeh6BP8WdjHz9POlSFKtSxFSCN2TjyNO7zZWQ6eHsZd1VOFDAcH/N313i6vpf3JXFmptqbheZTNmB38stYw==}
+
   '@libp2p/config@1.1.41':
     resolution: {integrity: sha512-LLXjBaig/wOH1LUe5iAf/lIXSN96V50rEO5/f8CE5+7bLRnNhqHGBe5zW3g2sUETYxILeJIu4ooy6mnQIrEhEQ==}
 
@@ -1364,8 +1367,8 @@ packages:
   '@libp2p/dcutr@3.0.34':
     resolution: {integrity: sha512-W0Vdr9bLBPFuSGGut3s2KzXmdt6xdUlurH/5lRaVFZqzjdxffDzpkAR6aWscVs5SUSyz+JdFnlxY5xCmSyqAAg==}
 
-  '@libp2p/gossipsub@17.2.8':
-    resolution: {integrity: sha512-5VqFMyZSMEsBpZIz1MVSd/odjXCE4oRwyCtxp4WDND7RwYXPri6KWdQ5J3yPvgyvxuDHg3XKfe7ZZ52DyKhydg==}
+  '@libp2p/gossipsub@17.2.9':
+    resolution: {integrity: sha512-xDMurBMvODGICpzqBaauEZOzUx7IAFctz2Y0/iDcjQixWJb8xswpCF/H5uslCh4FIe1/y7A6vUs4mjEwPUoC2A==}
     engines: {npm: '>=8.7.0'}
 
   '@libp2p/http-fetch@4.0.4':
@@ -1386,11 +1389,17 @@ packages:
   '@libp2p/identify@4.1.22':
     resolution: {integrity: sha512-pGEHdnkzUhJyfN7oroqpzGIeTLCYuoZOa4Kazd+Wfio+zkfiDvrpitVoIlRyBqXnSQY2pQQgEgOiWQzYKnPfgA==}
 
+  '@libp2p/identify@4.1.23':
+    resolution: {integrity: sha512-HYFU1BJgjnpgFJmxuC/LyuLJdKiUAHKDhehPSUxu+uUvcS2LQ3TgB12sYfcUK75bPXTSaGa5jug8LzxhlEh9Bw==}
+
   '@libp2p/interface-internal@3.2.5':
     resolution: {integrity: sha512-x6kKXnkRttUk+hoE7pGzwcexqQkwDCAdUadzH8qgOqtqlHF3OpmsyY3W5kYdi6njlcKWVDsoLXzW5uvPU6GqMA==}
 
   '@libp2p/interface-internal@3.3.0':
     resolution: {integrity: sha512-KiSm87WklVP1QbKv3sYcdrO3SjjTUcQsdue1+gE8g077S6cQYwHj1a5j6m79GMu5cq1dsBclueine3T9oVbS+g==}
+
+  '@libp2p/interface-internal@3.3.1':
+    resolution: {integrity: sha512-KQH42ej0P1q/4jZkN5m8R9ArJP2jTSjel6lyRF07No3zHRi3HBRKzxd99S1XXKxPZ1p2bn6A4qUlG4liEHS5kw==}
 
   '@libp2p/interface@3.4.0':
     resolution: {integrity: sha512-WBBw0NyLAWZz2HYfG2bXjBB2Qa0Aa6ssrQQCLZXHaMEJTdXiEagmQDojqXpy2Y6uvn1C+c4vBJkUulrgV0nfsg==}
@@ -1422,14 +1431,23 @@ packages:
   '@libp2p/multistream-select@7.0.35':
     resolution: {integrity: sha512-gQc49kfCRBcDI2ziepSxl2FQjPE9B37zT5gqSaO1uJP4HNBvShUyX6rcG5Xki96WeRuJuhvAWlzHjWBbEG9y5w==}
 
+  '@libp2p/multistream-select@7.0.36':
+    resolution: {integrity: sha512-tUFED2XdKmHGnyo8AkXacpRlqCYed8MBnYJi3R9KKdT9tCX/fwgSQ0cJ8uVTLMWRobh+SmEBZnstoEf4PxEWsw==}
+
   '@libp2p/noise@17.0.14':
     resolution: {integrity: sha512-DwGk6PXPA9AEbUNCZGwJcFYK1zkXPSyuGho5XNFHxs0pQUVyaPEWqgNFcB/WUa+Cjk3yozB/HW6Wyb6Rc7fZ8Q==}
+
+  '@libp2p/noise@17.0.15':
+    resolution: {integrity: sha512-frOy8wRwtl0Bw9G+0HgaH1opqqxKGd0cm2ET6M9GkacnM37r3eh7M13PhMZXmKGN0KhwTIIlcSDvHO21uNWzUg==}
 
   '@libp2p/peer-collections@7.0.35':
     resolution: {integrity: sha512-tLWuuN7rT1BYYBRyrGt8scfenJ3lJEu5AKJlcAMXTdqA+ChcxQAk5WytNUSSVs1P1Fscke9yhl6k+aE1MZI2hQ==}
 
   '@libp2p/peer-collections@7.0.36':
     resolution: {integrity: sha512-OCmC8TEFbykOalIH+YHQfDNQ5FD9/Nwu7pniKNBt+wP9h0+svaRdGZaejAdH2uVLPASVnJKREp7YW14u/lb48w==}
+
+  '@libp2p/peer-collections@7.0.37':
+    resolution: {integrity: sha512-zgUDXA2YxbTs4LH+4lEkXxK59+LR20GA4rhgliHaluBxD2NeyM8F26xYTGOG0ZYLPB+dDgJZU3ywRcwep0m4Bg==}
 
   '@libp2p/peer-id@6.0.19':
     resolution: {integrity: sha512-S2e9f2smfBpbkxxxRhtb64cs9qTEFQwzygjcm/DT24g9DBzNPh3n5lAxi0ViOvG8i2fIyITXJ+45d8TOZFeKCA==}
@@ -1442,6 +1460,9 @@ packages:
 
   '@libp2p/peer-store@12.0.38':
     resolution: {integrity: sha512-Vjp3QCGYmX1Ds+FyUr8kBYjtwjhuDsJCVXCwaRO/pUnH7BJcErdrETsZHf5aSeur+PFb/FtfJTnxoc8QIvsfAw==}
+
+  '@libp2p/peer-store@12.0.39':
+    resolution: {integrity: sha512-jDMWSavHyntZ7HkfZ1gf5NgT1Zgn6muA2XAv7uyIaFzeRuZ9aGxJ9pjkpEqgihGopo4aSzxTwaKA6vxK7ha4fQ==}
 
   '@libp2p/ping@3.1.19':
     resolution: {integrity: sha512-Xo2MdNwYpCbSLeWag2brTZcxkbxitCpwBOOzf5r69ZP6OW0POynpNLr9zI+oT17sXpOKjYPNVprfj6ase8qLzQ==}
@@ -1464,6 +1485,9 @@ packages:
   '@libp2p/utils@7.4.8':
     resolution: {integrity: sha512-ukB9pFVVogJcy/bJjALU2RXoToBMjHOn6DxKp3CpHv/25VZYRup9zhkxyLK7jpjdcQ/7I0mYDnrr7XenvlGqhQ==}
 
+  '@libp2p/utils@7.4.9':
+    resolution: {integrity: sha512-0CGkOJKhnocflr50rjpn/N3v7MTkPx8/8sjdsgGBSXVjddc4jkAfVAzPlLlTyvCKELbsGq2X5dQtwJo3oIcCCQ==}
+
   '@libp2p/webrtc@7.0.6':
     resolution: {integrity: sha512-9wqT1o4tjibR9q6jbnNleHcgNbM7k/73Xrhl9KcFZ5q4ASg5E1u0bCGY0yrDo4gcPEJc46YSjBBgipcR5aYPSA==}
     peerDependencies:
@@ -1472,8 +1496,8 @@ packages:
       react-native-webrtc:
         optional: true
 
-  '@libp2p/webrtc@8.0.3':
-    resolution: {integrity: sha512-SWBco/HOl9jSVpKGxFDtDMADAy2X8rhA0qJO1p3E0CANJtMsI8yn6pEDNMOH4yXPmSymeOJ+6glVuAgS1AhFXg==}
+  '@libp2p/webrtc@8.0.4':
+    resolution: {integrity: sha512-yZfPHqzfqivPZ000iYXXcScdMBvgcOvdDXtZIZiLv+l78zrSI8vvHMQlYzOgno0EB1llpQgEyn0NJUsNziTinA==}
     peerDependencies:
       react-native-webrtc: ^155.0.1
     peerDependenciesMeta:
@@ -1483,8 +1507,14 @@ packages:
   '@libp2p/websockets@10.1.30':
     resolution: {integrity: sha512-yPw2hRcavHNTCt9kY0kMQD/oMBB6SEkS9ki8Tu8icb7KiqMQvMPIi1sWPjHKEuOaHiQC9PDUByG+svaF8FEa7Q==}
 
+  '@libp2p/websockets@10.1.31':
+    resolution: {integrity: sha512-g53V39mIcjqKWgV5HHeoTS8g2mGec5Wtp0IcHF6gVzPT/8xVLSJ+wyZJcAWPHYsghytbLbI01Ybh2i2w/w7fOw==}
+
   '@libp2p/yamux@8.0.14':
     resolution: {integrity: sha512-9jZLJo+qIEN3uIiRRN1U2ZpRYOpWWnglFkNZH07Po5885sUmMer2e60EHOgaynnbNq4u7tNhN/a4RW/2ngiQ9g==}
+
+  '@libp2p/yamux@8.0.15':
+    resolution: {integrity: sha512-48S+YirH+FWH6W+vzEpYoxI6gtLnYO2vbpalIZqmBBNuRw/RkvVn1QGypwq5i2IwOnTVvO2dPk+0lEVlU5KbkA==}
 
   '@multiformats/dns@1.0.15':
     resolution: {integrity: sha512-W0zAMABtAn+3chgFcPGvllKND7M6GblMAAFcJQTy+iMmGiyFErZYPzAh2b50Y3SFf340iFV7+ckVgZkGfUyxzA==}
@@ -1989,26 +2019,11 @@ packages:
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
 
-  '@typescript-eslint/eslint-plugin@8.76.0':
-    resolution: {integrity: sha512-zZlTnZBaPtAuFcbFsFjUU5DcAj47rn4YH6I1gmIt9KqWYwsSjVDM6Sw/HlahpynfX/a2tTu3ybRCqUeuLMWS2g==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      '@typescript-eslint/parser': ^8.76.0
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/eslint-plugin@8.77.0':
     resolution: {integrity: sha512-qmuBlHsAtV301V38eoukXa5A61kTrAk3RCl0CDdoHryCo3z0Sq0+o8KqtYoLFSX5BtSYprI8BabtDa9CYXjyLA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@typescript-eslint/parser': ^8.77.0
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/parser@8.76.0':
-    resolution: {integrity: sha512-3eGOjslPhz/9Z+UMVI7G/4zPc1PseTX6OufRtD9kdEOyTLNgisAAMFs/3AdMUHzigs+Cdnqz74CsOKJcSouk6g==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
@@ -2025,12 +2040,6 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/project-service@8.76.0':
-    resolution: {integrity: sha512-2gboj5OdZnSy8fa18oda9Tq1Ci12bkES1zKI1CGS3a2jHWaFQblglQdH6jbupOp7edEcEhrEG4Z03NaX4zEVpg==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/project-service@8.77.0':
     resolution: {integrity: sha512-l12aAWXIt75NneURk/9B/QhN95eV+5Vq8uRxFIAZeaJwMZEDyMrdZCWb5ahXLigU5h4LBX6r9F2mcee45rXKnQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -2039,10 +2048,6 @@ packages:
 
   '@typescript-eslint/scope-manager@8.74.0':
     resolution: {integrity: sha512-kpOdpu4CpWN5U38ox3f727DwWRBtUAVhyUJtqTBYe5gf2wYoxac7PgKP14txrxN7ICVtcjlLdzjqfRgpSnDKvQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/scope-manager@8.76.0':
-    resolution: {integrity: sha512-KVbsme1Zf4klZYq/1gzE3J2jtE/k34FrFv/Fx7il62SkIaL+d+nMOKDK8fe4wuaDpcAFMWsV5lZQeCdpV6AKfA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/scope-manager@8.77.0':
@@ -2055,23 +2060,10 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/tsconfig-utils@8.76.0':
-    resolution: {integrity: sha512-YMfqFYyL+K7X+yE2n+NTgDbctdSfZUF4WkAb0KUFskdY59JSxLWfes7H891oRsDnUbG2RJR3IOy/krOlUsvr4A==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/tsconfig-utils@8.77.0':
     resolution: {integrity: sha512-0L+RQvK6DSK4OMfYilcVVbUEbNQfbNv5CNYROO/iTOZ3P2+KFP+D7aPQQIwhUovrNFQGxp4i7ZAEk7A5mmtONg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/type-utils@8.76.0':
-    resolution: {integrity: sha512-Jg1Ssxg6AwIv9oHJ3KjH2UPM00SwCg457s2cVxRcdsuE6Mh1ufdpRgnjOlpKNaitfUHIcPreu1UVD2ZhVZLiEg==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
   '@typescript-eslint/type-utils@8.77.0':
@@ -2083,10 +2075,6 @@ packages:
 
   '@typescript-eslint/types@8.74.0':
     resolution: {integrity: sha512-MpnMrJCVNpP1iVL8NiHkQZgQqIMBH5ewDGUPBh1pqQXwFtMFjsl1M03QcYPXmv6stCKEiF0PN7CGbU1ZbXFzEA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/types@8.76.0':
-    resolution: {integrity: sha512-24hyaXm6fNuSu0vsfyRuhVRqh0EVlKEu0cSswcC2+j/1TwZgEkiP7ubE+u9D4NRO0HyUpdC/I6K+BrFfG4VU+g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/types@8.77.0':
@@ -2101,19 +2089,6 @@ packages:
       typescript: '>=4.8.4 <6.1.0'
     peerDependenciesMeta:
       '@typescript/native':
-        optional: true
-
-  '@typescript-eslint/typescript-estree@8.76.0':
-    resolution: {integrity: sha512-EMNEt7arO9LBf2STCerEOuEmw8MPdIt3LDBAbvPM3w4vSrJomCto6p2kZ4QGUvPH8dEV86FyHLeZ5hEJ3Yoj7g==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
-      tsrs: '>=7.1.0-beta.tsrs2'
-      typescript: '>=4.8.4 <6.1.0'
-    peerDependenciesMeta:
-      '@typescript/native':
-        optional: true
-      tsrs:
         optional: true
 
   '@typescript-eslint/typescript-estree@8.77.0':
@@ -2136,13 +2111,6 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/utils@8.76.0':
-    resolution: {integrity: sha512-jFiCteg98LbMXBmGG9/5LKd2o9YrM030MzvxST6mWAIZcVCAIqIqWq9R3OhUiglBWujn4DVwJid5dG3Afckq6g==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/utils@8.77.0':
     resolution: {integrity: sha512-KYzsvQe0SpAbLwxQr4QgCNhOl6Vq3HvcqS73GUsZbSWS2Q+XnyQkKB3PffGvMmwZabUfGBp7BVz7xSad077IOA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -2152,10 +2120,6 @@ packages:
 
   '@typescript-eslint/visitor-keys@8.74.0':
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/visitor-keys@8.76.0':
-    resolution: {integrity: sha512-6UpwGN+GRJHab+ultfBzfKzUMZL4yaRAWvcpZt/l8ZavFItPL25s+c+NmhkodlvngWmvVcrWMG6/g+aRClQmjg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/visitor-keys@8.77.0':
@@ -4742,6 +4706,9 @@ packages:
   libp2p@3.6.0:
     resolution: {integrity: sha512-+ypH+DGkDVN6063N9x8uBhZvJg9RVAoLRa8phWZxPeA1Fok21JnDYBz3/ZBe9jHaIU/eYmC5+8OU8HrNeSdS3A==}
 
+  libp2p@3.6.1:
+    resolution: {integrity: sha512-ffgYSlt0fKVSKFOEpz5K3DA+Qcg7Eo4DxYW9Gg5ZKaEju5bKVBttlEAbNKLkNWpPjIv6/v8VrflwzEudvUhrBQ==}
+
   lilconfig@2.1.0:
     resolution: {integrity: sha512-utWOt/GHzuUxnLKxB6dk81RoOeoNeHgbrXiuGk4yyF5qlRz+iIVWu56E2fqGHFrXz0QNUhLB/8nKqvRH66JKGQ==}
     engines: {node: '>=10'}
@@ -6812,13 +6779,6 @@ packages:
     peerDependencies:
       typescript: '>=4.7.2'
 
-  typescript-eslint@8.76.0:
-    resolution: {integrity: sha512-PWauS8t9tmFysH7JwtWPnRc7Pw2B+b8v6YvqCJJFu4q6Sl5j42yIU3eCopRdEuH+H6O19G9esYBn0A1Xlcbq0g==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
   typescript-eslint@8.77.0:
     resolution: {integrity: sha512-OgpdWVYhYBTY3CTyfe6Wluttp/IMRrwh3SYrn8LUVhBxOfIK/1Jcdu000NXJnEhamyzYF8qCu20VOhXAiEXhng==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -8580,6 +8540,27 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
+  '@libp2p/circuit-relay-v2@4.2.22':
+    dependencies:
+      '@libp2p/crypto': 5.2.2
+      '@libp2p/interface': 3.5.0
+      '@libp2p/interface-internal': 3.3.1
+      '@libp2p/peer-collections': 7.0.37
+      '@libp2p/peer-id': 6.0.20
+      '@libp2p/peer-record': 9.0.21
+      '@libp2p/utils': 7.4.9
+      '@multiformats/multiaddr': 13.0.3
+      '@multiformats/multiaddr-matcher': 3.0.2
+      any-signal: 4.2.0
+      main-event: 1.0.5
+      multiformats: 14.0.8
+      nanoid: 6.0.2
+      progress-events: 1.1.0
+      protons-runtime: 7.1.2
+      retimeable-signal: 1.0.1
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+
   '@libp2p/config@1.1.41':
     dependencies:
       '@libp2p/crypto': 5.2.1
@@ -8619,13 +8600,13 @@ snapshots:
       protons-runtime: 7.1.2
       uint8arraylist: 3.0.2
 
-  '@libp2p/gossipsub@17.2.8':
+  '@libp2p/gossipsub@17.2.9':
     dependencies:
       '@libp2p/crypto': 5.2.2
       '@libp2p/interface': 3.5.0
-      '@libp2p/interface-internal': 3.3.0
+      '@libp2p/interface-internal': 3.3.1
       '@libp2p/peer-id': 6.0.20
-      '@libp2p/utils': 7.4.8
+      '@libp2p/utils': 7.4.9
       '@multiformats/multiaddr': 13.0.3
       denque: 2.1.0
       it-length-prefixed: 11.0.1
@@ -8709,6 +8690,23 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
+  '@libp2p/identify@4.1.23':
+    dependencies:
+      '@libp2p/crypto': 5.2.2
+      '@libp2p/interface': 3.5.0
+      '@libp2p/interface-internal': 3.3.1
+      '@libp2p/peer-id': 6.0.20
+      '@libp2p/peer-record': 9.0.21
+      '@libp2p/utils': 7.4.9
+      '@multiformats/multiaddr': 13.0.3
+      '@multiformats/multiaddr-matcher': 3.0.2
+      it-drain: 3.0.12
+      it-parallel: 3.0.16
+      main-event: 1.0.5
+      protons-runtime: 7.1.2
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+
   '@libp2p/interface-internal@3.2.5':
     dependencies:
       '@libp2p/interface': 3.4.0
@@ -8720,6 +8718,13 @@ snapshots:
     dependencies:
       '@libp2p/interface': 3.5.0
       '@libp2p/peer-collections': 7.0.36
+      '@multiformats/multiaddr': 13.0.3
+      progress-events: 1.1.0
+
+  '@libp2p/interface-internal@3.3.1':
+    dependencies:
+      '@libp2p/interface': 3.5.0
+      '@libp2p/peer-collections': 7.0.37
       '@multiformats/multiaddr': 13.0.3
       progress-events: 1.1.0
 
@@ -8842,6 +8847,14 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
+  '@libp2p/multistream-select@7.0.36':
+    dependencies:
+      '@libp2p/interface': 3.5.0
+      '@libp2p/utils': 7.4.9
+      it-length-prefixed: 11.0.1
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+
   '@libp2p/noise@17.0.14':
     dependencies:
       '@chainsafe/as-chacha20poly1305': 0.1.0
@@ -8850,6 +8863,22 @@ snapshots:
       '@libp2p/interface': 3.5.0
       '@libp2p/peer-id': 6.0.20
       '@libp2p/utils': 7.4.8
+      '@noble/ciphers': 2.4.0
+      '@noble/curves': 2.4.0
+      '@noble/hashes': 2.4.0
+      protons-runtime: 7.1.2
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+      wherearewe: 2.0.1
+
+  '@libp2p/noise@17.0.15':
+    dependencies:
+      '@chainsafe/as-chacha20poly1305': 0.1.0
+      '@chainsafe/as-sha256': 1.2.5
+      '@libp2p/crypto': 5.2.2
+      '@libp2p/interface': 3.5.0
+      '@libp2p/peer-id': 6.0.20
+      '@libp2p/utils': 7.4.9
       '@noble/ciphers': 2.4.0
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
@@ -8870,6 +8899,13 @@ snapshots:
       '@libp2p/interface': 3.5.0
       '@libp2p/peer-id': 6.0.20
       '@libp2p/utils': 7.4.8
+      multiformats: 14.0.8
+
+  '@libp2p/peer-collections@7.0.37':
+    dependencies:
+      '@libp2p/interface': 3.5.0
+      '@libp2p/peer-id': 6.0.20
+      '@libp2p/utils': 7.4.9
       multiformats: 14.0.8
 
   '@libp2p/peer-id@6.0.19':
@@ -8903,6 +8939,23 @@ snapshots:
       '@libp2p/crypto': 5.2.2
       '@libp2p/interface': 3.5.0
       '@libp2p/peer-collections': 7.0.36
+      '@libp2p/peer-id': 6.0.20
+      '@libp2p/peer-record': 9.0.21
+      '@multiformats/multiaddr': 13.0.3
+      interface-datastore: 10.0.1
+      it-all: 3.0.11
+      main-event: 1.0.5
+      mortice: 3.3.1
+      multiformats: 14.0.8
+      protons-runtime: 7.1.2
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+
+  '@libp2p/peer-store@12.0.39':
+    dependencies:
+      '@libp2p/crypto': 5.2.2
+      '@libp2p/interface': 3.5.0
+      '@libp2p/peer-collections': 7.0.37
       '@libp2p/peer-id': 6.0.20
       '@libp2p/peer-record': 9.0.21
       '@multiformats/multiaddr': 13.0.3
@@ -9024,6 +9077,33 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
+  '@libp2p/utils@7.4.9':
+    dependencies:
+      '@chainsafe/is-ip': 2.1.0
+      '@chainsafe/netmask': 2.0.0
+      '@libp2p/interface': 3.5.0
+      '@libp2p/logger': 6.2.18
+      '@multiformats/multiaddr': 13.0.3
+      '@multiformats/multiaddr-matcher': 3.0.2
+      '@sindresorhus/fnv1a': 4.0.0
+      any-signal: 4.2.0
+      cborg: 7.0.0
+      delay: 7.0.0
+      is-loopback-addr: 2.1.0
+      it-length-prefixed: 11.0.1
+      it-pipe: 3.0.1
+      it-pushable: 3.2.4
+      it-stream-types: 2.0.4
+      main-event: 1.0.5
+      p-defer: 4.0.1
+      p-event: 8.0.2
+      progress-events: 1.1.0
+      protons-runtime: 7.1.2
+      race-signal: 2.0.2
+      uint8-varint: 3.0.0
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+
   '@libp2p/webrtc@7.0.6':
     dependencies:
       '@chainsafe/is-ip': 2.1.0
@@ -9055,16 +9135,16 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
-  '@libp2p/webrtc@8.0.3':
+  '@libp2p/webrtc@8.0.4':
     dependencies:
       '@chainsafe/is-ip': 2.1.0
       '@libp2p/crypto': 5.2.2
       '@libp2p/interface': 3.5.0
-      '@libp2p/interface-internal': 3.3.0
+      '@libp2p/interface-internal': 3.3.1
       '@libp2p/keychain': 6.1.12
-      '@libp2p/noise': 17.0.14
+      '@libp2p/noise': 17.0.15
       '@libp2p/peer-id': 6.0.20
-      '@libp2p/utils': 7.4.8
+      '@libp2p/utils': 7.4.9
       '@multiformats/multiaddr': 13.0.3
       '@multiformats/multiaddr-matcher': 3.0.2
       '@peculiar/webcrypto': 1.7.2
@@ -9103,10 +9183,34 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
+  '@libp2p/websockets@10.1.31':
+    dependencies:
+      '@libp2p/interface': 3.5.0
+      '@libp2p/utils': 7.4.9
+      '@multiformats/multiaddr': 13.0.3
+      '@multiformats/multiaddr-matcher': 3.0.2
+      '@multiformats/multiaddr-to-uri': 12.0.0
+      main-event: 1.0.5
+      p-event: 8.0.2
+      progress-events: 1.1.0
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+      ws: 8.23.1
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
   '@libp2p/yamux@8.0.14':
     dependencies:
       '@libp2p/interface': 3.5.0
       '@libp2p/utils': 7.4.8
+      race-signal: 2.0.2
+      uint8arraylist: 3.0.2
+
+  '@libp2p/yamux@8.0.15':
+    dependencies:
+      '@libp2p/interface': 3.5.0
+      '@libp2p/utils': 7.4.9
       race-signal: 2.0.2
       uint8arraylist: 3.0.2
 
@@ -9743,24 +9847,6 @@ snapshots:
 
   '@types/unist@3.0.3': {}
 
-  '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
-    dependencies:
-      '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/scope-manager': 8.76.0
-      '@typescript-eslint/type-utils': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/visitor-keys': 8.76.0
-      eslint: 9.39.5(supports-color@8.1.1)
-      ignore: 7.0.17
-      natural-compare: 1.4.0
-      ts-api-utils: 2.5.0(typescript@6.0.3)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@typescript/native'
-      - supports-color
-      - tsrs
-
   '@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
@@ -9779,14 +9865,18 @@ snapshots:
       - supports-color
       - tsrs
 
-  '@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/scope-manager': 8.76.0
-      '@typescript-eslint/types': 8.76.0
-      '@typescript-eslint/typescript-estree': 8.76.0(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/visitor-keys': 8.76.0
-      debug: 4.4.3(supports-color@8.1.1)
+      '@eslint-community/regexpp': 4.12.4
+      '@typescript-eslint/parser': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/scope-manager': 8.77.0
+      '@typescript-eslint/type-utils': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/visitor-keys': 8.77.0
       eslint: 9.39.5(supports-color@8.1.1)
+      ignore: 7.0.17
+      natural-compare: 1.4.0
+      ts-api-utils: 2.5.0(typescript@6.0.3)
       typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
@@ -9807,6 +9897,20 @@ snapshots:
       - supports-color
       - tsrs
 
+  '@typescript-eslint/parser@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/scope-manager': 8.77.0
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/typescript-estree': 8.77.0(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/visitor-keys': 8.77.0
+      debug: 4.4.3(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+      - tsrs
+
   '@typescript-eslint/project-service@8.74.0(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
@@ -9816,10 +9920,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/project-service@8.76.0(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/project-service@8.77.0(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.76.0(typescript@6.0.3)
-      '@typescript-eslint/types': 8.76.0
+      '@typescript-eslint/tsconfig-utils': 8.77.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.77.0
       debug: 4.4.3(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -9839,11 +9943,6 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
 
-  '@typescript-eslint/scope-manager@8.76.0':
-    dependencies:
-      '@typescript-eslint/types': 8.76.0
-      '@typescript-eslint/visitor-keys': 8.76.0
-
   '@typescript-eslint/scope-manager@8.77.0':
     dependencies:
       '@typescript-eslint/types': 8.77.0
@@ -9853,27 +9952,13 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  '@typescript-eslint/tsconfig-utils@8.76.0(typescript@6.0.3)':
+  '@typescript-eslint/tsconfig-utils@8.77.0(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
 
   '@typescript-eslint/tsconfig-utils@8.77.0(typescript@7.1.2)':
     dependencies:
       typescript: 7.1.2
-
-  '@typescript-eslint/type-utils@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
-    dependencies:
-      '@typescript-eslint/types': 8.76.0
-      '@typescript-eslint/typescript-estree': 8.76.0(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      debug: 4.4.3(supports-color@8.1.1)
-      eslint: 9.39.5(supports-color@8.1.1)
-      ts-api-utils: 2.5.0(typescript@6.0.3)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@typescript/native'
-      - supports-color
-      - tsrs
 
   '@typescript-eslint/type-utils@8.77.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
@@ -9889,9 +9974,21 @@ snapshots:
       - supports-color
       - tsrs
 
-  '@typescript-eslint/types@8.74.0': {}
+  '@typescript-eslint/type-utils@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/typescript-estree': 8.77.0(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      debug: 4.4.3(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+      - tsrs
 
-  '@typescript-eslint/types@8.76.0': {}
+  '@typescript-eslint/types@8.74.0': {}
 
   '@typescript-eslint/types@8.77.0': {}
 
@@ -9910,14 +10007,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/typescript-estree@8.76.0(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/typescript-estree@8.77.0(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/project-service': 8.76.0(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/tsconfig-utils': 8.76.0(typescript@6.0.3)
-      '@typescript-eslint/types': 8.76.0
-      '@typescript-eslint/visitor-keys': 8.76.0
+      '@typescript-eslint/project-service': 8.77.0(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.77.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.12
+      minimatch: 11.0.19
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -9952,19 +10049,6 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@typescript-eslint/utils@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
-    dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5(supports-color@8.1.1))
-      '@typescript-eslint/scope-manager': 8.76.0
-      '@typescript-eslint/types': 8.76.0
-      '@typescript-eslint/typescript-estree': 8.76.0(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.5(supports-color@8.1.1)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@typescript/native'
-      - supports-color
-      - tsrs
-
   '@typescript-eslint/utils@8.77.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(supports-color@8.1.1))
@@ -9978,14 +10062,22 @@ snapshots:
       - supports-color
       - tsrs
 
+  '@typescript-eslint/utils@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+    dependencies:
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5(supports-color@8.1.1))
+      '@typescript-eslint/scope-manager': 8.77.0
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/typescript-estree': 8.77.0(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 9.39.5(supports-color@8.1.1)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+      - tsrs
+
   '@typescript-eslint/visitor-keys@8.74.0':
     dependencies:
       '@typescript-eslint/types': 8.74.0
-      eslint-visitor-keys: 5.0.1
-
-  '@typescript-eslint/visitor-keys@8.76.0':
-    dependencies:
-      '@typescript-eslint/types': 8.76.0
       eslint-visitor-keys: 5.0.1
 
   '@typescript-eslint/visitor-keys@8.77.0':
@@ -10145,7 +10237,7 @@ snapshots:
       '@types/chai-subset': 1.3.6(@types/chai@4.3.20)
       '@types/mocha': 10.0.10
       '@types/node': 24.19.4
-      '@typescript-eslint/parser': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       amaro: 1.3.0
       buffer: 6.0.3
       bun: 1.4.5
@@ -10168,7 +10260,7 @@ snapshots:
       esbuild: 0.28.2
       eslint: 9.39.5(supports-color@8.1.1)
       eslint-formatter-unix: 9.0.1
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-jsdoc: 62.9.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-no-only-tests: 3.4.0
       execa: 9.6.1
@@ -11648,11 +11740,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1):
+  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       debug: 3.2.7(supports-color@8.1.1)
     optionalDependencies:
-      '@typescript-eslint/parser': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       eslint: 9.39.5(supports-color@8.1.1)
       eslint-import-resolver-node: 0.3.10(supports-color@8.1.1)
     transitivePeerDependencies:
@@ -11665,7 +11757,7 @@ snapshots:
       eslint: 9.39.5(supports-color@8.1.1)
       eslint-compat-utils: 0.5.1(eslint@9.39.5(supports-color@8.1.1))
 
-  eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1):
+  eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@rtsao/scc': 1.1.0
       array-includes: 3.2.0
@@ -11676,7 +11768,7 @@ snapshots:
       doctrine: 2.1.0
       eslint: 9.39.5(supports-color@8.1.1)
       eslint-import-resolver-node: 0.3.10(supports-color@8.1.1)
-      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
+      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
       hasown: 2.0.4
       is-core-module: 2.18.0
       is-glob: 4.0.3
@@ -11688,7 +11780,7 @@ snapshots:
       string.prototype.trimend: 1.0.10
       tsconfig-paths: 3.15.0
     optionalDependencies:
-      '@typescript-eslint/parser': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
@@ -13172,6 +13264,36 @@ snapshots:
       race-signal: 2.0.2
       uint8arrays: 6.1.1
 
+  libp2p@3.6.1:
+    dependencies:
+      '@chainsafe/is-ip': 2.1.0
+      '@chainsafe/netmask': 2.0.0
+      '@libp2p/crypto': 5.2.2
+      '@libp2p/interface': 3.5.0
+      '@libp2p/interface-internal': 3.3.1
+      '@libp2p/logger': 6.2.18
+      '@libp2p/multistream-select': 7.0.36
+      '@libp2p/peer-collections': 7.0.37
+      '@libp2p/peer-id': 6.0.20
+      '@libp2p/peer-store': 12.0.39
+      '@libp2p/utils': 7.4.9
+      '@multiformats/dns': 1.0.15
+      '@multiformats/multiaddr': 13.0.3
+      '@multiformats/multiaddr-matcher': 3.0.2
+      any-signal: 4.2.0
+      datastore-core: 12.0.1
+      interface-datastore: 10.0.1
+      it-merge: 3.0.15
+      it-parallel: 3.0.16
+      main-event: 1.0.5
+      multiformats: 14.0.8
+      p-defer: 4.0.1
+      p-event: 8.0.2
+      p-retry: 9.0.0
+      progress-events: 1.1.0
+      race-signal: 2.0.2
+      uint8arrays: 6.1.1
+
   lilconfig@2.1.0: {}
 
   lilconfig@3.1.5: {}
@@ -13951,7 +14073,7 @@ snapshots:
       find-up: 8.0.0
       globals: 17.15.0
       peowly: 1.3.3
-      typescript-eslint: 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      typescript-eslint: 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -15647,19 +15769,6 @@ snapshots:
       typescript: 6.0.3
       yargs: 17.7.3
 
-  typescript-eslint@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
-    dependencies:
-      '@typescript-eslint/eslint-plugin': 8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/parser': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/typescript-estree': 8.76.0(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.5(supports-color@8.1.1)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@typescript/native'
-      - supports-color
-      - tsrs
-
   typescript-eslint@8.77.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2):
     dependencies:
       '@typescript-eslint/eslint-plugin': 8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)
@@ -15668,6 +15777,19 @@ snapshots:
       '@typescript-eslint/utils': 8.77.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)
       eslint: 10.17.0(supports-color@8.1.1)
       typescript: 7.1.2
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+      - tsrs
+
+  typescript-eslint@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+    dependencies:
+      '@typescript-eslint/eslint-plugin': 8.77.0(@typescript-eslint/parser@8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/typescript-estree': 8.77.0(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 9.39.5(supports-color@8.1.1)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
